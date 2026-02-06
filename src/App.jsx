@@ -1,8 +1,11 @@
 import React from 'react';
+import Header from './components/Header';
 
 function App() {
   return (
     <div className="app">
+      <Header />
+
       {/* Hero Section */}
       <section className="hero">
         <div className="container">
